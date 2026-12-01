@@ -2010,7 +2010,7 @@ body.is-loading {
    10. FOOTER & GIANT WORDMARK
    -------------------------------------------------------------------------- */
 .site-footer {
-  background-color: #772d00;
+  background-color: #f16510 ;
   color: #ffffff;
   padding-block: var(--space-3xl) var(--space-xl);
   overflow: hidden;
