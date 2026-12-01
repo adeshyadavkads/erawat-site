@@ -17,6 +17,7 @@
 
     function setOpen(isOpen) {
       nav.classList.toggle("is-open", isOpen);
+      toggleBtn.classList.toggle("is-open", isOpen);
       toggleBtn.setAttribute("aria-expanded", String(isOpen));
     }
 
